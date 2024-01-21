@@ -7,3 +7,12 @@ Aqui empiezan las tareas enumeradas iniciando desde la numero 999.
 Esta seccion sera dificil de leer, asi que mucha suerte
 
 ## Tarea #999
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/279b6e8b-45ee-4556-bd73-ef04bb403444)
+
+...literalmente estamos leyendolo en el repositorio. Esto ya esta hecho
+
+## Tarea #998
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/86093dac-89e9-4082-8317-ce6c3f493d4c)
+
