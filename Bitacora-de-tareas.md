@@ -16,6 +16,10 @@ Esta seccion sera dificil de leer, asi que mucha suerte
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/86093dac-89e9-4082-8317-ce6c3f493d4c)
 
+Escogi ubuntu pq se ve interesante, no hubo ninguna otra explicacion
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/856e4d9a-2494-45bd-aad3-252de964a921)
+
 ## Tarea #997
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/0ea4ce3e-fccb-463a-b353-bea577ee816f)
