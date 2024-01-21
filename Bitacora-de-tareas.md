@@ -16,3 +16,11 @@ Esta seccion sera dificil de leer, asi que mucha suerte
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/86093dac-89e9-4082-8317-ce6c3f493d4c)
 
+## Tarea #997
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/0ea4ce3e-fccb-463a-b353-bea577ee816f)
+
+Facilito el tutorial
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/74d6c292-c050-43c6-8dc2-93e5e0e95e04)
+
