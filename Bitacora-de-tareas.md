@@ -24,3 +24,59 @@ Facilito el tutorial
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/74d6c292-c050-43c6-8dc2-93e5e0e95e04)
 
+## Tarea #996
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/7c243958-3454-4ff1-8e07-284f25bcf6ef)
+
+Lo mostre a tiempo, LO SUBI LO VI LO HISE, USTED LO SABE
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/bfa5fc1b-49f3-4932-852f-ca9c98610965)
+
+## Tarea #995
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/20357357-9bb0-45a1-84ba-e11430c42d59)
+
+## Tarea #994
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/381defe8-65af-4767-90b8-ab70b0517a01)
+
+## Tarea #993
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/2c81d5c0-d890-4b23-87d6-34ea347ab154)
+
+## Tarea #992
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/c13ee8c5-edc7-49d0-9034-8405e9866ff2)
+
+## Tarea #991
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/34567346-9ee6-4232-b9a2-16401afc3d58)
+
+## Tarea #990
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/3a9cd9a1-08f8-4671-9fd9-adab428c62db)
+
+## Tarea #989
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/becea67b-217d-4558-8cc6-99b6aa9c2008)
+
+## Tarea #988
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/b11fa859-a3b9-41d1-8a4c-0843bd74789e)
+
+## Tarea #987
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/175a73f0-4f17-4902-95ff-72b8f59b7324)
+
+## Tarea #986
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/fe94d274-31b8-40ae-9137-d5d08011f88c)
+
+## Tarea #985
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/dc9a4382-7a83-4b15-9815-925e5f4bff92)
+
+## Tarea #984
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/074c83ae-644f-4ec7-bbbf-31de89eb4617)
+
