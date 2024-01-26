@@ -84,3 +84,10 @@ Lo mostre a tiempo, LO SUBI LO VI LO HISE, USTED LO SABE
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/074c83ae-644f-4ec7-bbbf-31de89eb4617)
 
+## Tarea #984
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/a72a1d31-563d-4233-9f38-252886e6bb84)
+
+Sorprendentemente fácil. Me gusto mucho aprender a usar scripts. Si existe algún apartado en la wiki el cuál pueda usarse para redactar mis conocimientos, entonces ahi los guiaría.
+
+en fin, los elementos se encuentran [Aqui](Elementos de Tareas/Tarea #983)
