@@ -64,6 +64,8 @@ Lo mostre a tiempo, LO SUBI LO VI LO HISE, USTED LO SABE
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/becea67b-217d-4558-8cc6-99b6aa9c2008)
 
+La primera parte del curso la complete, pero continuar en los proximos cuartos requiere una membresia en la pagina. luego la hare.
+
 ## Tarea #988
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/b11fa859-a3b9-41d1-8a4c-0843bd74789e)
