@@ -93,3 +93,5 @@ La primera parte del curso la complete, pero continuar en los proximos cuartos r
 Sorprendentemente fácil. Me gusto mucho aprender a usar scripts. Si existe algún apartado en la wiki el cuál pueda usarse para redactar mis conocimientos, entonces ahi los guiaría.
 
 en fin, los elementos se encuentran [Aqui](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/main/Elementos%20de%20Tareas/Tarea%20%23983)
+
+<script src = "Elementos de Tareas/Tarea #983/DiagnosticoPArcial1.cast" async></script>
