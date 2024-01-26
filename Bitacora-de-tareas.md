@@ -94,4 +94,4 @@ Sorprendentemente f√°cil. Me gusto mucho aprender a usar scripts. Si existe alg√
 
 en fin, los elementos se encuentran [Aqui](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/main/Elementos%20de%20Tareas/Tarea%20%23983)
 
-<script src = "Elementos de Tareas/Tarea #983/DiagnosticoPArcial1.cast" async></script>
+<script src = "https://asciinema.org/a/pytcL3xrXnjjJQXzh5kH81umq" async></script>
