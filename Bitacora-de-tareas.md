@@ -94,4 +94,4 @@ Sorprendentemente f√°cil. Me gusto mucho aprender a usar scripts. Si existe alg√
 
 en fin, los elementos se encuentran [Aqui](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/main/Elementos%20de%20Tareas/Tarea%20%23983)
 
-<script async id="asciicast-pytcL3xrXnjjJQXzh5kH81umq" src="https://asciinema.org/a/pytcL3xrXnjjJQXzh5kH81umq.js"></script>
+[![asciicast](https://asciinema.org/a/pytcL3xrXnjjJQXzh5kH81umq.svg)](https://asciinema.org/a/pytcL3xrXnjjJQXzh5kH81umq)
