@@ -86,7 +86,7 @@ La primera parte del curso la complete, pero continuar en los proximos cuartos r
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/074c83ae-644f-4ec7-bbbf-31de89eb4617)
 
-## Tarea #984
+## Tarea #983
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/a72a1d31-563d-4233-9f38-252886e6bb84)
 
