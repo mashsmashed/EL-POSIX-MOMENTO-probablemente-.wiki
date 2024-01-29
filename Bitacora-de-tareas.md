@@ -1,13 +1,12 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cafe Menu</title>
     <link href="styles.css" rel="stylesheet"/>
   </head>
 
 # Bitacora de tareas de Posix???
 
-<div align="center">
+<div align="center" style="font-family:times_new_roman;>
 
 ![bitacora](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/80b652fb-65c7-46ef-90ee-7359465be5db)
 
