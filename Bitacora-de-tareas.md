@@ -6,6 +6,7 @@ Aqui empiezan las tareas enumeradas iniciando desde la numero 999.
 
 Esta seccion sera dificil de leer, asi que mucha suerte
 
+<div align="center">
 ## Tarea #999
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/279b6e8b-45ee-4556-bd73-ef04bb403444)
@@ -95,4 +96,4 @@ Sorprendentemente f√°cil. Me gusto mucho aprender a usar scripts. Si existe alg√
 en fin, los elementos se encuentran [Aqui](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/main/Elementos%20de%20Tareas/Tarea%20%23983)
 
 ![wow](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/5fbb54dd-64bf-4ec8-92e2-7cae9e4eda4d)
-
+</div>
