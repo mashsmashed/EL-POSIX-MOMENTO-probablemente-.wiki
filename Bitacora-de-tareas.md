@@ -1,13 +1,19 @@
 <head>
+    <style>
+body {
+  background-image: url('Elementos de wiki/Imagenes/diseño loco.png');
+}
+</style>
+
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="styles.css" rel="stylesheet"/>
-  </head>
+</head>
 
 # Bitacora de tareas de Posix???
 
 <div align="center">
-
+  <body>
 ![bitacora](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/80b652fb-65c7-46ef-90ee-7359465be5db)
 
 Aqui empiezan las tareas enumeradas iniciando desde la numero 999.
@@ -103,4 +109,6 @@ Sorprendentemente fácil. Me gusto mucho aprender a usar scripts. Si existe alg�
 en fin, los elementos se encuentran [Aqui](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/main/Elementos%20de%20Tareas/Tarea%20%23983)
 
 ![wow](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/5fbb54dd-64bf-4ec8-92e2-7cae9e4eda4d)
+
+   </body>
 </div>
