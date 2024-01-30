@@ -1,15 +1,3 @@
-<head>
-    <style>
-body {
-  background-image: url('Elementos de wiki/Imagenes/diseño loco.png');
-}
-</style>
-
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="styles.css" rel="stylesheet"/>
-</head>
-
 # Bitacora de tareas de Posix???
 
 <div align="center">
