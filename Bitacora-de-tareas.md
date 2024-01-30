@@ -47,7 +47,7 @@ El menu no es complicado. Es sencillo, pero cabe aclarar que si utilice scripts 
 Subo los scripts usados al repositorio en el link de aqui.
 la grabacion estara incrustada aqui y en el readme de mi repositorio
 
-
+![grabacion1](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/8db4bc91-f37b-4831-bce8-f1f832b5bed8)
 
 ## Tarea #994
 
