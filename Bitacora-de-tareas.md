@@ -43,6 +43,12 @@ Lo mostre a tiempo, LO SUBI LO VI LO HISE, USTED LO SABE
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/20357357-9bb0-45a1-84ba-e11430c42d59)
 
+El menu no es complicado. Es sencillo, pero cabe aclarar que si utilice scripts para hacer ciertas funciones.
+Subo los scripts usados al repositorio en el link de aqui.
+la grabacion estara incrustada aqui y en el readme de mi repositorio
+
+
+
 ## Tarea #994
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/381defe8-65af-4767-90b8-ab70b0517a01)
