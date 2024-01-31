@@ -57,6 +57,8 @@ la grabacion estara incrustada aqui y en el readme de mi repositorio
 
 Root, con los directorios en cuestion
 
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/e4d95709-da39-475e-ab72-318381b5b61b)
+
 Si aun queda dudas, anexo el script y su grabacion en los elementos de la tarea
 
 ## Tarea #994
