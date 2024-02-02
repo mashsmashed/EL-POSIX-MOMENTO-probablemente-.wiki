@@ -69,6 +69,12 @@ Si aun queda dudas, anexo el script y su grabacion en los elementos de la tarea
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/2c81d5c0-d890-4b23-87d6-34ea347ab154)
 
+Los 18 scripts son, en realidad, ejercicios para ayudarnos a entender ciertos conceptos para usar la terminal. Usamos funciones, cambios de colores y ciclos for y until, y la verdad es que valio la pena leerlos lentamente, y TRANSCRIBIRLOS, no solo copiar y pegarlos.
+
+Puse mi toque en algunos scripts (le quite la mayoria) para darle un sentido de autenticidad, y solo reserve comentarios para cosas que necesitaba que me quedaran MUY CLARAS. Son las 3 am.
+
+EN fin, los codigos y se pueden encontrar [aqui.](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/d059e50faaffee3c9d9bb9afa65453790ed40b98/Elementos%20de%20Tareas/Tarea%20%23993)
+
 ## Tarea #992
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/c13ee8c5-edc7-49d0-9034-8405e9866ff2)
