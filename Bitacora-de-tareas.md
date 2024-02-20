@@ -11,8 +11,6 @@ Esta seccion sera dificil de leer, asi que mucha suerte
 
 ## Tarea #999
 
-<span style="color:blue">some *blue* text</span>
-
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/279b6e8b-45ee-4556-bd73-ef04bb403444)
 
 ...literalmente estamos leyendolo en el repositorio. Esto ya esta hecho
