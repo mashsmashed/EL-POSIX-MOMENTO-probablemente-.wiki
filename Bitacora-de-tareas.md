@@ -65,6 +65,10 @@ Si aun queda dudas, anexo el script y su grabacion en los elementos de la tarea
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/381defe8-65af-4767-90b8-ab70b0517a01)
 
+PRESENCIEN, MI CREACION
+
+![TUTORIALGIT](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/e59cfe02-6aa6-42a3-b8d4-dd5faec70ef9)
+
 ## Tarea #993
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/2c81d5c0-d890-4b23-87d6-34ea347ab154)
