@@ -127,5 +127,30 @@ en fin, los elementos se encuentran [Aqui](https://github.com/mashsmashed/EL-POS
 
 ![wow](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/5fbb54dd-64bf-4ec8-92e2-7cae9e4eda4d)
 
+## Tarea #982
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/c0107a93-e60e-40c2-939d-e8a3d69c8a7b)
+
+## Tarea #981
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/716525af-9c53-4dae-9df1-a4c9f85555b1)
+
+La tarea esta terminada. El archivo que almacena todos los scripts esta [aqui](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/5c1e5198b7435dac44da0333366343e1b64990e0/Elementos%20de%20Tareas/Tarea%20%23981)
+
+he aqui la demo del script en accion
+
+![Menu18_demo](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/0a40b468-9a23-4ad9-bed9-89407135478b)
+
+## Tarea #980
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/8002b513-2c47-43fe-9850-054b34fe01e5)
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/d5cf4e24-98de-4a79-b111-e1771930bde7)
+
+## Tarea #979
+
+![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/2f132706-3b3c-4118-bd39-86a65eab54b5)
+
+
    </body>
 </div>
