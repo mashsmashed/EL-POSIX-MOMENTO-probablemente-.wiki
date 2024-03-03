@@ -109,6 +109,10 @@ La primera parte del curso la complete, pero continuar en los proximos cuartos r
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/175a73f0-4f17-4902-95ff-72b8f59b7324)
 
+MI JAIL BUAHAHAHAHAHA. es una version modificada del codigo mostrado en el video. El reto es descubrir de que personaje mitico estamos hablando, y encontrar una forma de desencriptar KEY.enc. 
+
+[Aquí,](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/028bf3f1b50454ebcf98be393ba71d592fad11e4/Elementos%20de%20Tareas/Tarea%20%23987) descarga la carpeta JAIL y dentro, corre JAILSCRIPT para comenzar. tus pistas estan en info.txt.
+
 ## Tarea #986
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/fe94d274-31b8-40ae-9137-d5d08011f88c)
