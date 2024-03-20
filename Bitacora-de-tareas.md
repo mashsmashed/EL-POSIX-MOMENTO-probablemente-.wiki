@@ -121,6 +121,16 @@ MI JAIL BUAHAHAHAHAHA. es una version modificada del codigo mostrado en el video
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/dc9a4382-7a83-4b15-9815-925e5f4bff92)
 
+He creado una herramienta que te deja editar el prompt de bash, BIEN CHIDO LA VERDAD (solo te deja cambiar la variable de PS1 en el archivo de .bashrc pero FUE CREATIVO A MI ME GUSTO)
+
+el archivo se encuentra [en esta carpeta.](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/tree/7fd2c57595fcaed17a7705c0ceb387daf438209b/Elementos%20de%20Tareas/Tarea%20%23985)
+
+A este punto ya deberian saber navegar mi repositorio... si una tarea tiene elementos, tiene su carpeta dedicada en la pagina principal del repositorio.
+
+He aqui un ejemplo de lo que pude hacer con esta herramienta:
+
+![EXAMPLE](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/ed79764f-79a7-40e3-bbd1-94ecdeef7dcf)
+
 ## Tarea #984
 
 ![image](https://github.com/mashsmashed/EL-POSIX-MOMENTO-probablemente-/assets/142301714/074c83ae-644f-4ec7-bbbf-31de89eb4617)
